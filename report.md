@@ -14,3 +14,9 @@
 
 ## Шаг 8. Публикация сайта
 Включил GitHub Pages в настройках репозитория. Сайт доступен по адресу: https://max-destr0y3r-assass1n-klller-of-k1ngs.github.io/homework-IIT/
+
+## Шаг 7. Загрузка на GitHub
+Создал репозиторий homework-IIT на GitHub, подключил его командой git remote add origin и отправил код командой git push -u origin main. Для авторизации использовал Personal Access Token.
+
+## Шаг 8. Публикация сайта на GitHub Pages
+Включил GitHub Pages в настройках репозитория (Deploy from a branch, ветка main). Сайт доступен по адресу: https://max-destr0y3r-assass1n-klller-of-k1ngs.github.io/homework-IIT/
